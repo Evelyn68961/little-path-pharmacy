@@ -37,11 +37,11 @@
 <section class="px-6 md:px-10 py-10 bg-paper border-t border-ink/10">
   <div class="max-w-7xl mx-auto flex flex-wrap items-center gap-3 text-sm">
     <span class="text-xs tracking-widest uppercase text-stone mr-2">分類</span>
-    <span class="bg-honey/40 text-ink px-4 py-1.5 rounded-full text-sm">全部 (12)</span>
-    <span class="bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">用藥安全 (4)</span>
-    <span class="bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">季節保健 (3)</span>
-    <span class="bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">老年照護 (3)</span>
-    <span class="bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">母嬰用藥 (2)</span>
+    <button type="button" data-cat="all" class="cat-pill bg-honey/40 text-ink px-4 py-1.5 rounded-full text-sm cursor-pointer">全部 (24)</button>
+    <button type="button" data-cat="用藥安全" class="cat-pill bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">用藥安全 (6)</button>
+    <button type="button" data-cat="季節保健" class="cat-pill bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">季節保健 (6)</button>
+    <button type="button" data-cat="老年照護" class="cat-pill bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">老年照護 (6)</button>
+    <button type="button" data-cat="母嬰用藥" class="cat-pill bg-cream border border-ink/10 text-stone px-4 py-1.5 rounded-full text-sm hover:bg-bone cursor-pointer">母嬰用藥 (6)</button>
   </div>
 </section>
 
@@ -50,17 +50,17 @@
   <div class="max-w-7xl mx-auto">
     <div class="reveal grid md:grid-cols-12 gap-8 md:gap-12 items-center">
       <div class="md:col-span-6">
-        <div class="article-1 article-img-wrap aspect-[4/3] w-full rounded-sm overflow-hidden"></div>
+        <div id="feat-img" class="art-timing article-img-wrap aspect-[4/3] w-full rounded-sm overflow-hidden"></div>
       </div>
       <div class="md:col-span-6">
-        <p class="text-xs tracking-widest uppercase text-honey-dark mb-4">本月精選 · 用藥安全 · 3 min read</p>
-        <h2 class="font-display text-3xl md:text-5xl text-ink leading-[1.15] mb-6">
-          飯前吃？飯後吃？<br/>那到底什麼時候吃？
+        <p id="feat-eyebrow" class="text-xs tracking-widest uppercase text-honey-dark mb-4">本月精選 · 用藥安全 · 3 min read</p>
+        <h2 id="feat-title" class="font-display text-3xl md:text-5xl text-ink leading-[1.15] mb-6">
+          飯前吃？飯後吃？那到底什麼時候吃？
         </h2>
-        <p class="text-stone leading-[1.95] text-base md:text-lg mb-6">
+        <p id="feat-excerpt" class="text-stone leading-[1.95] text-base md:text-lg mb-6">
           藥袋上的時機說明，常常讓人看得一頭霧水。「飯前」、「空腹」、「睡前」這些詞背後其實有具體的時間定義，吃錯時間不只效果打折，有時候還會傷胃。我們用一張圖表，把最常見的三種時機講清楚。
         </p>
-        <a href="/articles/timing.html" class="link-u text-ink text-sm tracking-wide">繼續閱讀 →</a>
+        <a id="feat-link" href="/articles/timing.html" class="link-u text-ink text-sm tracking-wide">繼續閱讀 →</a>
       </div>
     </div>
   </div>
@@ -73,58 +73,220 @@
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
 
-      <a href="/articles/winter-blood-pressure.html" class="article-card reveal block">
+      <a href="/articles/winter-blood-pressure.html" data-cat="季節保健" class="article-card reveal block">
         <div class="overflow-hidden rounded-sm mb-6">
-          <div class="article-2 article-img-wrap aspect-[4/3] w-full"></div>
+          <div class="art-winter-bp article-img-wrap aspect-[4/3] w-full"></div>
         </div>
         <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">季節保健 · 4 min read · 2026.04</p>
         <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">冬天早晨量血壓，為什麼特別高？</h3>
         <p class="text-stone leading-[1.9] text-sm">氣溫變化對血壓的影響比想像中更大。給高血壓朋友一份冬季自我照護清單，也給家人一份觀察指南。</p>
       </a>
 
-      <a href="/articles/elderly-meds.html" class="article-card reveal reveal-d1 block">
+      <a href="/articles/elderly-meds.html" data-cat="老年照護" class="article-card reveal reveal-d1 block">
         <div class="overflow-hidden rounded-sm mb-6">
-          <div class="article-3 article-img-wrap aspect-[4/3] w-full"></div>
+          <div class="art-elderly article-img-wrap aspect-[4/3] w-full"></div>
         </div>
-        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">老年用藥 · 5 min read · 2026.04</p>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">老年照護 · 5 min read · 2026.04</p>
         <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">家裡長輩的藥，該怎麼整理才安心？</h3>
         <p class="text-stone leading-[1.9] text-sm">分裝盒、標籤、拍照留底 — 三個小方法，幫您把阿公阿嬤的用藥變得清楚又安全。</p>
       </a>
 
-      <a href="/articles/medication-abbreviations.html" class="article-card reveal reveal-d2 block">
+      <a href="/articles/medication-abbreviations.html" data-cat="用藥安全" class="article-card reveal reveal-d2 block">
         <div class="overflow-hidden rounded-sm mb-6">
-          <div class="article-1 article-img-wrap aspect-[4/3] w-full"></div>
+          <div class="art-abbrev article-img-wrap aspect-[4/3] w-full"></div>
         </div>
         <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">用藥安全 · 6 min read · 2026.03</p>
         <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">藥袋上看不懂的英文縮寫，整理好了</h3>
         <p class="text-stone leading-[1.9] text-sm">PRN、QID、PO、HS — 這些藥袋上常見的縮寫，到底是什麼意思？做成一張可以收藏的對照表。</p>
       </a>
 
-      <a href="/articles/baby-fever.html" class="article-card reveal block">
+      <a href="/articles/baby-fever.html" data-cat="母嬰用藥" class="article-card reveal block">
         <div class="overflow-hidden rounded-sm mb-6">
-          <div class="article-2 article-img-wrap aspect-[4/3] w-full"></div>
+          <div class="art-baby article-img-wrap aspect-[4/3] w-full"></div>
         </div>
         <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">母嬰用藥 · 4 min read · 2026.03</p>
         <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">寶寶發燒，退燒藥要不要吃？</h3>
         <p class="text-stone leading-[1.9] text-sm">不是發燒就要退燒。給新手爸媽的判斷流程：什麼時候用退燒貼、什麼時候吃藥、什麼時候掛急診。</p>
       </a>
 
-      <a href="/articles/supplements-myths.html" class="article-card reveal reveal-d1 block">
+      <a href="/articles/supplements-myths.html" data-cat="用藥安全" class="article-card reveal reveal-d1 block">
         <div class="overflow-hidden rounded-sm mb-6">
-          <div class="article-3 article-img-wrap aspect-[4/3] w-full"></div>
+          <div class="art-supp article-img-wrap aspect-[4/3] w-full"></div>
         </div>
         <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">用藥安全 · 5 min read · 2026.02</p>
         <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">保健食品越多越好？三個常見的迷思</h3>
         <p class="text-stone leading-[1.9] text-sm">B 群可以早晚吃？葉黃素一定要連續吃六個月？魚油配藥到底會不會出事？藥師逐一回答。</p>
       </a>
 
-      <a href="/articles/clinic-visit-checklist.html" class="article-card reveal reveal-d2 block">
+      <a href="/articles/clinic-visit-checklist.html" data-cat="老年照護" class="article-card reveal reveal-d2 block">
         <div class="overflow-hidden rounded-sm mb-6">
-          <div class="article-1 article-img-wrap aspect-[4/3] w-full"></div>
+          <div class="art-checklist article-img-wrap aspect-[4/3] w-full"></div>
         </div>
         <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">老年照護 · 7 min read · 2026.02</p>
         <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">陪長輩回診時，藥師建議您準備這六樣東西</h3>
         <p class="text-stone leading-[1.9] text-sm">健保卡之外，其實還有更重要的。一份回診清單，讓醫師更快理解現況，也讓您不用每次重複講。</p>
+      </a>
+
+      <a href="/articles/split-pills.html" data-cat="用藥安全" class="article-card reveal block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-split article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">用藥安全 · 4 min read · 2026.01</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">藥可以剝半嗎？哪些絕對不行</h3>
+        <p class="text-stone leading-[1.9] text-sm">有些藥剝半沒問題，有些一剝就毀了藥效甚至傷身。教您從藥錠外觀分辨，以及不確定時怎麼問。</p>
+      </a>
+
+      <a href="/articles/drug-interactions.html" data-cat="用藥安全" class="article-card reveal reveal-d1 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-grapefruit article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">用藥安全 · 5 min read · 2025.12</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">葡萄柚汁配藥，真的會出事嗎？</h3>
+        <p class="text-stone leading-[1.9] text-sm">葡萄柚、紅麴、銀杏 — 有些日常食物會悄悄改變藥效。哪些組合要小心，哪些只是以訛傳訛。</p>
+      </a>
+
+      <a href="/articles/storage-heat.html" data-cat="用藥安全" class="article-card reveal reveal-d2 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-storage article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">用藥安全 · 4 min read · 2025.11</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">藥放在車上、浴室，會不會壞掉？</h3>
+        <p class="text-stone leading-[1.9] text-sm">高溫和潮濕是藥品的兩大殺手。從藥怎麼擺、放哪裡，到胰島素這類針劑的冷藏眉角，一次說清楚。</p>
+      </a>
+
+      <a href="/articles/expiry-date.html" data-cat="用藥安全" class="article-card reveal block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-expiry article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">用藥安全 · 4 min read · 2025.10</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">過期的藥還能吃嗎？開封後能放多久？</h3>
+        <p class="text-stone leading-[1.9] text-sm">「有效期限」和「開封後保存期」是兩回事。藥水、藥膏、眼藥水開封後其實沒您想的能放那麼久。</p>
+      </a>
+
+      <a href="/articles/flu-season-care.html" data-cat="季節保健" class="article-card reveal reveal-d1 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-flu article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">季節保健 · 4 min read · 2026.01</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">流感季，除了勤洗手還能做什麼？</h3>
+        <p class="text-stone leading-[1.9] text-sm">流感季來了，洗手、口罩、作息怎麼搭配才有效？也教您分辨感冒和流感、什麼時候該就醫。</p>
+      </a>
+
+      <a href="/articles/summer-heatstroke.html" data-cat="季節保健" class="article-card reveal reveal-d2 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-heatstroke article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">季節保健 · 3 min read · 2025.07</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">夏天中暑前的五個警訊</h3>
+        <p class="text-stone leading-[1.9] text-sm">中暑不是突然發生的，身體會先給訊號。認得這五個警訊，幫自己和家裡長輩及早降溫。</p>
+      </a>
+
+      <a href="/articles/spring-allergy.html" data-cat="季節保健" class="article-card reveal block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-allergy article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">季節保健 · 5 min read · 2026.03</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">春天鼻子過敏，藥要一直吃嗎？</h3>
+        <p class="text-stone leading-[1.9] text-sm">過敏性鼻炎的藥，到底是發作才吃還是要長期吃？抗組織胺會不會愈吃愈沒效？藥師說分明。</p>
+      </a>
+
+      <a href="/articles/autumn-dry-skin.html" data-cat="季節保健" class="article-card reveal reveal-d1 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-dryskin article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">季節保健 · 4 min read · 2025.10</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">秋天皮膚乾癢，乳液和藥膏怎麼選？</h3>
+        <p class="text-stone leading-[1.9] text-sm">換季皮膚乾癢抓不停，保濕乳液、類固醇藥膏、止癢藥該怎麼分？擦的順序又是什麼？</p>
+      </a>
+
+      <a href="/articles/rainy-joint-pain.html" data-cat="季節保健" class="article-card reveal reveal-d2 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-jointpain article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">季節保健 · 4 min read · 2025.09</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">一變天關節就痛，是錯覺嗎？</h3>
+        <p class="text-stone leading-[1.9] text-sm">老人家常說「變天前膝蓋會先知道」。這到底有沒有根據？關節痛時該熱敷還是冰敷、該不該吃止痛藥。</p>
+      </a>
+
+      <a href="/articles/swallowing-pills.html" data-cat="老年照護" class="article-card reveal block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-swallow article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">老年照護 · 4 min read · 2026.02</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">長輩吞藥困難，可以配什麼一起吞？</h3>
+        <p class="text-stone leading-[1.9] text-sm">吞藥卡卡、噎到嗆到，是很多長輩的日常。哪些藥能配軟食、哪些不能磨粉，藥師教您安全的小技巧。</p>
+      </a>
+
+      <a href="/articles/fall-prevention.html" data-cat="老年照護" class="article-card reveal reveal-d1 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-fall article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">老年照護 · 5 min read · 2025.12</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">預防跌倒：原來有些藥也是元凶</h3>
+        <p class="text-stone leading-[1.9] text-sm">長輩跌倒，有時不只是地滑。某些降血壓、安眠、過敏的藥會讓人頭暈、站不穩。一起檢視用藥清單。</p>
+      </a>
+
+      <a href="/articles/polypharmacy.html" data-cat="老年照護" class="article-card reveal reveal-d2 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-polypharm article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">老年照護 · 6 min read · 2025.11</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">一天吃十幾種藥，能不能減一點？</h3>
+        <p class="text-stone leading-[1.9] text-sm">多重慢性病讓藥愈疊愈多。哪些可能重複、哪些能和醫師討論停掉？帶您認識「減藥」這件事。</p>
+      </a>
+
+      <a href="/articles/blood-sugar-monitor.html" data-cat="老年照護" class="article-card reveal block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-bloodsugar article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">老年照護 · 5 min read · 2026.04</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">在家量血糖，怎麼量才準？</h3>
+        <p class="text-stone leading-[1.9] text-sm">同一根手指反覆扎、酒精沒乾就採血 — 量血糖的小細節會影響數字。也談打胰島素的朋友怎麼搭配監測。</p>
+      </a>
+
+      <a href="/articles/baby-cough.html" data-cat="母嬰用藥" class="article-card reveal reveal-d1 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-babycough article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">母嬰用藥 · 4 min read · 2026.02</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">寶寶咳嗽，需要吃止咳藥嗎？</h3>
+        <p class="text-stone leading-[1.9] text-sm">一歲以下不建議用止咳藥，那寶寶咳到睡不著怎麼辦？藥師教您居家照護和該就醫的紅旗訊號。</p>
+      </a>
+
+      <a href="/articles/pregnancy-meds.html" data-cat="母嬰用藥" class="article-card reveal reveal-d2 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-pregnancy article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">母嬰用藥 · 5 min read · 2026.03</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">懷孕了，感冒可以吃藥嗎？</h3>
+        <p class="text-stone leading-[1.9] text-sm">懷孕生病最怕吃錯藥傷到寶寶。哪些成分相對安全、哪些要避開？孕期用藥的基本原則一次掌握。</p>
+      </a>
+
+      <a href="/articles/breastfeeding-meds.html" data-cat="母嬰用藥" class="article-card reveal block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-breastfeed article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">母嬰用藥 · 5 min read · 2026.01</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">哺乳期間吃藥，會影響母乳嗎？</h3>
+        <p class="text-stone leading-[1.9] text-sm">餵母乳時生病不必硬撐。多數常見藥物其實相容哺乳，重點是時間怎麼抓、哪些真的要避開。</p>
+      </a>
+
+      <a href="/articles/baby-vitamin-d.html" data-cat="母嬰用藥" class="article-card reveal reveal-d1 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-vitamind article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">母嬰用藥 · 3 min read · 2025.09</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">寶寶要不要補充維他命 D？</h3>
+        <p class="text-stone leading-[1.9] text-sm">純母乳寶寶常被建議補充維他命 D，但要補多少、補到幾歲？滴劑怎麼選、怎麼餵不浪費。</p>
+      </a>
+
+      <a href="/articles/baby-medicine-tips.html" data-cat="母嬰用藥" class="article-card reveal reveal-d2 block">
+        <div class="overflow-hidden rounded-sm mb-6">
+          <div class="art-babymed article-img-wrap aspect-[4/3] w-full"></div>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-honey-dark mb-3">母嬰用藥 · 4 min read · 2025.08</p>
+        <h3 class="font-display text-xl md:text-2xl text-ink leading-snug mb-3">怎麼餵寶寶吃藥不全吐出來？</h3>
+        <p class="text-stone leading-[1.9] text-sm">餵藥像打仗？掌握餵藥器的用法、藥水能不能混果汁、吐出來要不要補餵，讓餵藥不再是惡夢。</p>
       </a>
 
     </div>

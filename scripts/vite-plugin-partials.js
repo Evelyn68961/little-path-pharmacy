@@ -46,8 +46,13 @@ export default function partialsPlugin() {
 
     configureServer(server) {
       server.watcher.add(`${PARTIALS_DIR}/**/*.html`)
+      // Normalize path separators — chokidar can report forward slashes on
+      // Windows even though path.resolve() returns backslashes, which used to
+      // make this filter silently miss every change.
+      const partialsDirNorm = PARTIALS_DIR.replace(/\\/g, '/')
       const reload = (file) => {
-        if (file.startsWith(PARTIALS_DIR)) {
+        const norm = file.replace(/\\/g, '/')
+        if (norm.startsWith(partialsDirNorm) && norm.endsWith('.html')) {
           partials = loadPartials()
           server.ws.send({ type: 'full-reload' })
         }

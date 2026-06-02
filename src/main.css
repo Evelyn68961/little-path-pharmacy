@@ -6,6 +6,7 @@
    so classes unique to sub-pages get purged. */
 @source "../*.html";
 @source "../articles/*.html";
+@source "../scripts/partials/*.html";
 
 /* ============================================================
    Design tokens — replaces the old tailwind.config colors/fonts.
@@ -123,21 +124,46 @@ body {
   background-position: center;
 }
 
-.article-1 {
-  background-image: url('../images/article-1.jpg');
+/* Per-article thumbnails — one image per topic (see scripts/gen-article-images.py) */
+.art-timing,
+.art-winter-bp,
+.art-elderly,
+.art-abbrev,
+.art-baby,
+.art-supp,
+.art-checklist {
   background-size: cover;
   background-position: center;
 }
-.article-2 {
-  background-image: url('../images/article-2.jpg');
-  background-size: cover;
-  background-position: center;
-}
-.article-3 {
-  background-image: url('../images/article-3.jpg');
-  background-size: cover;
-  background-position: center;
-}
+.art-timing    { background-image: url('../images/timing.jpg'); }
+.art-winter-bp { background-image: url('../images/winter-blood-pressure.jpg'); }
+.art-elderly   { background-image: url('../images/elderly-meds.jpg'); }
+.art-abbrev    { background-image: url('../images/medication-abbreviations.jpg'); }
+.art-baby      { background-image: url('../images/baby-fever.jpg'); }
+.art-supp      { background-image: url('../images/supplements-myths.jpg'); }
+.art-checklist { background-image: url('../images/clinic-visit-checklist.jpg'); }
+/* 用藥安全 */
+.art-split     { background-image: url('../images/split-pills.jpg'); background-size: cover; background-position: center; }
+.art-grapefruit{ background-image: url('../images/drug-interactions.jpg'); background-size: cover; background-position: center; }
+.art-storage   { background-image: url('../images/storage-heat.jpg'); background-size: cover; background-position: center; }
+.art-expiry    { background-image: url('../images/expiry-date.jpg'); background-size: cover; background-position: center; }
+/* 季節保健 */
+.art-flu       { background-image: url('../images/flu-season-care.jpg'); background-size: cover; background-position: center; }
+.art-heatstroke{ background-image: url('../images/summer-heatstroke.jpg'); background-size: cover; background-position: center; }
+.art-allergy   { background-image: url('../images/spring-allergy.jpg'); background-size: cover; background-position: center; }
+.art-dryskin   { background-image: url('../images/autumn-dry-skin.jpg'); background-size: cover; background-position: center; }
+.art-jointpain { background-image: url('../images/rainy-joint-pain.jpg'); background-size: cover; background-position: center; }
+/* 老年照護 */
+.art-swallow   { background-image: url('../images/swallowing-pills.jpg'); background-size: cover; background-position: center; }
+.art-fall      { background-image: url('../images/fall-prevention.jpg'); background-size: cover; background-position: center; }
+.art-polypharm { background-image: url('../images/polypharmacy.jpg'); background-size: cover; background-position: center; }
+.art-bloodsugar{ background-image: url('../images/blood-sugar-monitor.jpg'); background-size: cover; background-position: center; }
+/* 母嬰用藥 */
+.art-babycough { background-image: url('../images/baby-cough.jpg'); background-size: cover; background-position: center; }
+.art-pregnancy { background-image: url('../images/pregnancy-meds.jpg'); background-size: cover; background-position: center; }
+.art-breastfeed{ background-image: url('../images/breastfeeding-meds.jpg'); background-size: cover; background-position: center; }
+.art-vitamind  { background-image: url('../images/baby-vitamin-d.jpg'); background-size: cover; background-position: center; }
+.art-babymed   { background-image: url('../images/baby-medicine-tips.jpg'); background-size: cover; background-position: center; }
 
 /* ============================================================
    Nav — frosted glass blur

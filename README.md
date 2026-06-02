@@ -28,7 +28,7 @@ Deploy the `dist/` folder to Vercel, Netlify, GitHub Pages, or any static host.
 | `/` | Homepage | Full hero + 6 path cards + featured testimonial |
 | `/about.html` | 關於藥師 | Pharmacist bio, philosophy, by-the-numbers, credentials |
 | `/services.html` | 服務項目 | 5 detailed services + prescription flow + FAQ accordion |
-| `/clinics.html` | 合作診所 | Partner clinics for vaccine administration (regulatory) |
+| `/clinics.html` | 合作診所 | Partner clinics — doctors diagnose & prescribe insulin / GLP-1; pharmacy dispenses + injection teaching |
 | `/products.html` | 店內品項 | 6 OTC categories with brand examples |
 | `/regulars.html` | 老朋友專區 | Member perks + sample LINE reminders |
 | `/corner.html` | 健康小角落 | Article index + newsletter signup |
